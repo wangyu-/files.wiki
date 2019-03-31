@@ -118,8 +118,10 @@ jar cf wc.jar WordCount*.class
 ### 准备数据
 #### 1.在宿主机上准备一些英文的文本文件，保存到data目录
 ![](https://raw.githubusercontent.com/wangyu-/files/master/images/ds_lab/Capture.PNG)
+
+图里面是3本英文小说，因为版权问题就不传上来了。只要自己随便找一些有一定数据量的英文文本就好，命名也不需要按照图里命名成`1.txt` `2.txt` `3.txt`，只要放到data文件夹下就可以了，因为后面的mapreduce输入是以整个目录为单位的。
 #### 2.把data目录传到虚拟机
-方法不限。
+方法不限。比如 直接拖拽/挂载共享目录/scp/`ctrl-c ctrl-v`/拷到U盘再把U盘给虚拟机，看你的虚拟机支持哪种方式了。
 #### 3.把data目录传到hadoop集群
 在虚拟机内，data所在的目录，执行：
 ```
