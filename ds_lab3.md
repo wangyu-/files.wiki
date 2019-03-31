@@ -121,7 +121,7 @@ jar cf wc.jar WordCount*.class
 #### 2.把data目录传到虚拟机
 方法不限。
 #### 3.把data目录传到hadoop集群
-在虚拟机内执行：
+在虚拟机内，data所在的目录，执行：
 ```
 hadoop fs -mkdir /input/  #在hdfs上建立一个/input目录
 hadoop fs -put ./data /input/ #把data目录上传到hdfs的/input目录
