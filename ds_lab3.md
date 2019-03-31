@@ -4,7 +4,7 @@
 
 ### 环境
 
-本文假定hadoop环境已经搭好，hdfs和yarn服务已经启动并正常运行。
+本文假定hadoop环境已经搭好，hdfs和yarn服务已经启动并正常运行。如果还没搭好，请参考 [这里](http://keyanjie.net/2019/03/29/Hadoop-installed-in-Ubuntu1604/)
 
 hadoop版本为2.9.2。 
 
