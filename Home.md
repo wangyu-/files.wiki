@@ -6,4 +6,4 @@ Welcome to the files wiki!
 
 [[tcpdump]]
 
-[[信任关系权限]]
+[[ssh信任关系权限]]
