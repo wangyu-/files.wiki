@@ -7,3 +7,5 @@ Welcome to the files wiki!
 [[tcpdump]]
 
 [[ssh信任关系权限]]
+
+[[git cheatsheet]]
