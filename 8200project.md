@@ -1,10 +1,11 @@
 #### 申请机器
 ```qsub -I -l select=1:ncpus=40:ngpus=2:gpu_model=v100:mem=100gb,walltime=72:00:00```   #申请2个GPU，免得有人在同一机器上跑，性能测试不准 
 
-#### 做第一个实验
+#### 做第一个实验 (在metaflow自己的inference engine上运行网络)
+
 ```module add cuda-toolkit/9.0.176```
 
-```module add cuDNN/9.0v7```   (`cuDNN/7.0v4.0`和`cuDNN/8.0v5.1`不能编译) (`cuDNN/8.0v7`貌似也可以，tensorflow没试过，其它可以跑)
+```module add cuDNN/9.0v7```   (`cuDNN/7.0v4.0`和`cuDNN/8.0v5.1`不能编译) (`cuDNN/8.0v7`貌似也可以，没试过tensorflow，其它可以跑)
 
 进入`jiazhihao-metaflow_sysml19-d1ddcc5/code`目录，运行`make gpu`
 
@@ -12,7 +13,8 @@
 
 ```./mf --dnn squeezenet```
 
-#### 做第三个实验
+#### 做第三个实验 (导出网络，在tensorflow和tensorflow XLA上运行)
+
 在第一个实验基础上：
 ```module load anaconda3/5.0.1```
 ```conda create -n tf_env pip python=3.6```
