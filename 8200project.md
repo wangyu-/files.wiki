@@ -43,4 +43,4 @@ python tf_executor.py --graph_file ../noopt_sq --xla
 #### note
 第二个实验因为palmetto上没有tensorRT,做不了
 squeezenet参数可以换成 inception, resnet50, or rnntc
-
+palmetto上的V100机器有2个GPU,可以在做实验前先运行“export CUDA_VISIBLE_DEVICES=0”，这样可以强制CUDA只使用一个GPU，跟作者环境比较像。
