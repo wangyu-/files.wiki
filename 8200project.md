@@ -48,6 +48,8 @@ squeezenet参数可以换成 inception, resnet50, or rnntc
 palmetto上的V100机器有2个GPU,可以在做实验前先运行“export CUDA_VISIBLE_DEVICES=0”，这样可以强制CUDA只使用一个GPU，跟作者环境比较像。
 
 #### note2
+cuDNN/9.0v7貌似有bug
+
 cuDNN换成
 `module add cuDNN/10.0v7.4.2`
 
