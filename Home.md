@@ -11,3 +11,5 @@ Welcome to the files wiki!
 [[git cheatsheet]]
 
 [[8200project]]
+
+[[6050exam]]
