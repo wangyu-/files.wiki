@@ -17,8 +17,11 @@
 
 在第一个实验基础上：
 ```module load anaconda3/5.0.1```
+
 ```conda create -n tf_env pip python=3.6```
+
 ```source activate tf_env```
+
 ```pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.5.0-cp36-cp36m-linux_x86_64.whl```  (把1.5.0换成1.12.0可以安装，但是最后运行的时候有问题)
 
 在`jiazhihao-metaflow_sysml19-d1ddcc5/`目录，运行:
