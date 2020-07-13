@@ -25,10 +25,15 @@ x86_64-w64-mingw32-g++-posix   -o tinymapper_wepoll.exe       -I. main.cpp log.c
 
 ```
 cd ~/libev-mingw
-./configure --host=x86_64-w64-mingw32 --prefix=/home/wangyu/mingw_opt/
+./configure --host=x86_64-w64-mingw32 --prefix=/usr/x86_64-w64-mingw32/
 ```
 ```
 make
 sudo make install
 x86_64-w64-mingw32-g++-posix   -o tinymapper_wepoll.exe       -I. main.cpp log.cpp common.cpp fd_manager.cpp -std=c++11 -Wall -Wextra -Wno-unused-variable -Wno-unused-parameter -Wno-missing-field-initializers  -ggdb -static -O2   -DNO_LIBEV_EMBED -D_WIN32 -lev -lws2_32
+```
+
+## to build 32bit version
+```
+./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32/
 ```
