@@ -15,3 +15,5 @@ Welcome to the files wiki!
 [[6050exam]]
 
 [[cross compile and link libev_wepoll]]
+
+[[set ibus-pinyin from terminal]]
