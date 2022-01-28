@@ -1,7 +1,7 @@
-1. install
+### 1. install
 ```sudo apt install ibus ibus-pinyin```
 
-2. set xprofile
+### 2. set xprofile
 
 ```
 export GTK_IM_MODULE=ibus
@@ -13,7 +13,7 @@ save the above to ~/.xprofile
 
 you need to restart or  re-login x before next step
 
-3. set ibus 
+### 3. set ibus 
 
 run cmd to dump conf:
 ```
@@ -41,7 +41,7 @@ dconf load /desktop/ibus/ < ibus.dconf
 
 you need to restart or  re-login x before next step
 
-4. test it working
+### 4. test it working
 
 open chrome
 try to type something on a textbox,  it's still english
