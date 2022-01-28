@@ -46,6 +46,6 @@ you need to restart or  re-login x before next step
 open chrome
 try to type something on a textbox,  it's still english
 
-now press <win>+<space>  or(<cmd>+<space> on mac)
+now press `<win>+<space>`  or(`<cmd>+<space>` on mac)
 
 type something random, then you can see chinese
