@@ -1,3 +1,7 @@
+Tested with xfce4.   
+
+Gnome 3 doesn't seem to work, since it doesn't respect the `xprofile` in step 2.
+
 ### 1. install
 ```sudo apt install ibus ibus-pinyin```
 
