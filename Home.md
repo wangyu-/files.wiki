@@ -1,5 +1,7 @@
 Welcome to the files wiki!
 
+[[tmp notes]]
+
 [[ds_lab3]]
 
 [[备忘]]
