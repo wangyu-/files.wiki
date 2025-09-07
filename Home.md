@@ -1,7 +1,5 @@
 Welcome to the files wiki!
 
-[[tmp notes]]
-
 [[ds_lab3]]
 
 [[备忘]]
@@ -19,3 +17,5 @@ Welcome to the files wiki!
 [[cross compile and link libev_wepoll]]
 
 [[set ibus-pinyin from terminal]]
+
+[[tmp notes]]
